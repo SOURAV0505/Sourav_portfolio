@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Sourav Singh - Full Stack Developer Portfolio. A retro-futuristic desktop experience.">
+    <title>SouravOS v2026 | Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=VT323&family=Space+Mono:wght@400;700&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- CRT Scanlines Overlay -->
+    <div class="scanlines"></div>
+
+    <!-- Desktop -->
+    <div class="desktop">
+        <!-- Desktop Icons -->
+        <div class="desktop-icons">
+            <div class="desktop-icon" data-window="about">
+                <div class="icon-image">👤</div>
+                <span>About.exe</span>
+            </div>
+            <div class="desktop-icon" data-window="projects">
+                <div class="icon-image">📁</div>
+                <span>Projects</span>
+            </div>
+            <div class="desktop-icon" data-window="skills">
+                <div class="icon-image">⚡</div>
+                <span>Skills.sys</span>
+            </div>
+            <div class="desktop-icon" data-window="education">
+                <div class="icon-image">🎓</div>
+                <span>Education</span>
+            </div>
+            <div class="desktop-icon" data-window="terminal">
+                <div class="icon-image">▶</div>
+                <span>Terminal</span>
+            </div>
+            <div class="desktop-icon" data-window="contact">
+                <div class="icon-image">📡</div>
+                <span>Contact.link</span>
+            </div>
+        </div>
+
+        <!-- Windows Container -->
+        <div class="windows-container">
+            <!-- About Window (Terminal Style) -->
+            <div class="window" id="about-window" style="left: 100px; top: 50px;">
+                <div class="window-titlebar">
+                    <div class="window-buttons">
+                        <span class="btn-close"></span>
+                        <span class="btn-minimize"></span>
+                        <span class="btn-maximize"></span>
+                    </div>
+                    <span class="window-title">about_sourav.exe</span>
+                </div>
+                <div class="window-content terminal-content">
+                    <div class="terminal-text">
+                        <span class="prompt">C:\Users\Sourav></span> <span class="command">whoami</span>
+                        <br><br>
+                        <span class="output glitch" data-text="SOURAV SINGH">SOURAV SINGH</span>
+                        <br>
+                        <span class="output">━━━━━━━━━━━━━━━━━━━━━━━━━━━━</span>
+                        <br><br>
+                        <span class="prompt">></span> <span class="label">ROLE:</span> Full Stack Developer
+                        <br>
+                        <span class="prompt">></span> <span class="label">STATUS:</span> <span class="status-online">●
+                            ONLINE</span>
+                        <br>
+                        <span class="prompt">></span> <span class="label">LOCATION:</span> Ghaziabad, India
+                        <br>
+                        <span class="prompt">></span> <span class="label">VERSION:</span> 2026.02
+                        <br><br>
+                        <span class="output blink">Building scalable apps with clean architecture_</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projects Window -->
+            <div class="window" id="projects-window" style="left: 450px; top: 80px; display: none;">
+                <div class="window-titlebar">
+                    <div class="window-buttons">
+                        <span class="btn-close"></span>
+                        <span class="btn-minimize"></span>
+                        <span class="btn-maximize"></span>
+                    </div>
+                    <span class="window-title">📁 My Projects</span>
+                </div>
+                <div class="window-content">
+                    <div class="folder-grid">
+                        <div class="folder-item">
+                            <div class="folder-icon">🛒</div>
+                            <div class="folder-info">
+                                <h3>Artisan Bazaar</h3>
+                                <p>React.js • Vite • CSS</p>
+                                <span class="folder-desc">Pan-India handicrafts marketplace</span>
+                            </div>
+                        </div>
+                        <div class="folder-item">
+                            <div class="folder-icon">🥗</div>
+                            <div class="folder-info">
+                                <h3>NutriTrack</h3>
+                                <p>React.js • JavaScript</p>
+                                <span class="folder-desc">Nutrition tracking web app</span>
+                            </div>
+                        </div>
+                        <div class="folder-item">
+                            <div class="folder-icon">💼</div>
+                            <div class="folder-info">
+                                <h3>Portfolio</h3>
+                                <p>HTML • CSS • JS</p>
+                                <span class="folder-desc">Personal showcase website</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills Window -->
+            <div class="window" id="skills-window" style="left: 200px; top: 200px; display: none;">
+                <div class="window-titlebar">
+                    <div class="window-buttons">
+                        <span class="btn-close"></span>
+                        <span class="btn-minimize"></span>
+                        <span class="btn-maximize"></span>
+                    </div>
+                    <span class="window-title">⚡ skills.sys</span>
+                </div>
+                <div class="window-content">
+                    <div class="skills-container">
+                        <div class="skill-category">
+                            <h4>[ LANGUAGES ]</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag cyan">Python</span>
+                                <span class="skill-tag magenta">JavaScript</span>
+                                <span class="skill-tag lime">PHP</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>[ FRONTEND ]</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag magenta">React.js</span>
+                                <span class="skill-tag cyan">HTML/CSS</span>
+                                <span class="skill-tag lime">Tailwind</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>[ BACKEND ]</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag lime">MySQL</span>
+                                <span class="skill-tag cyan">PHP</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>[ TOOLS ]</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag magenta">Git</span>
+                                <span class="skill-tag cyan">Docker</span>
+                                <span class="skill-tag lime">VS Code</span>
+                            </div>
+                        </div>
+                        <div class="skill-category">
+                            <h4>[ EMERGING ]</h4>
+                            <div class="skill-tags">
+                                <span class="skill-tag cyan">Blockchain</span>
+                                <span class="skill-tag magenta">Smart Contracts</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education Window -->
+            <div class="window" id="education-window" style="left: 500px; top: 250px; display: none;">
+                <div class="window-titlebar">
+                    <div class="window-buttons">
+                        <span class="btn-close"></span>
+                        <span class="btn-minimize"></span>
+                        <span class="btn-maximize"></span>
+                    </div>
+                    <span class="window-title">🎓 Education Log</span>
+                </div>
+                <div class="window-content">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2023 - 2026</span>
+                                <h4>B.Tech in Computer Science</h4>
+                                <p>ABES Engineering College, Ghaziabad</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2020 - 2023</span>
+                                <h4>Diploma in CSE</h4>
+                                <p>DSEU Rajokri Campus, Delhi</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-marker"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-date">2017</span>
+                                <h4>Class X - CBSE</h4>
+                                <p>G.R Convent School, Indirapuram</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Terminal Window -->
+            <div class="window" id="terminal-window" style="left: 150px; top: 300px; display: none;">
+                <div class="window-titlebar terminal-bar">
+                    <div class="window-buttons">
+                        <span class="btn-close"></span>
+                        <span class="btn-minimize"></span>
+                        <span class="btn-maximize"></span>
+                    </div>
+                    <span class="window-title">▶ certifications.log</span>
+                </div>
+                <div class="window-content terminal-content">
+                    <div class="terminal-text">
+                        <span class="prompt">root@sourav:~$</span> cat certifications.log
+                        <br><br>
+                        <span class="output">[✓] AI Fundamentals - IBM</span><br>
+                        <span class="output">[✓] Blockchain Technology</span><br>
+                        <span class="output">[✓] Cloud Computing</span><br>
+                        <span class="output">[✓] Python Essential</span><br>
+                        <br>
+                        <span class="prompt">root@sourav:~$</span> cat experience.log
+                        <br><br>
+                        <span class="output cyan">> Code Unnati (SAP)</span><br>
+                        <span class="output"> Training: AI, Blockchain, IoT, ML</span><br>
+                        <br>
+                        <span class="output magenta">> IBM (Virtual)</span><br>
+                        <span class="output"> Cloud: AWS, Azure, GCP</span><br>
+                        <br>
+                        <span class="blink">█</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Contact Window -->
+            <div class="window" id="contact-window" style="left: 400px; top: 150px; display: none;">
+                <div class="window-titlebar">
+                    <div class="window-buttons">
+                        <span class="btn-close"></span>
+                        <span class="btn-minimize"></span>
+                        <span class="btn-maximize"></span>
+                    </div>
+                    <span class="window-title">📡 Connect</span>
+                </div>
+                <div class="window-content">
+                    <div class="contact-grid">
+                        <a href="mailto:sourav.singh552002@gmail.com" class="contact-item">
+                            <span class="contact-icon">📧</span>
+                            <span class="contact-label">EMAIL</span>
+                            <span class="contact-value">sourav.singh552002@gmail.com</span>
+                        </a>
+                        <a href="tel:+919650696711" class="contact-item">
+                            <span class="contact-icon">📱</span>
+                            <span class="contact-label">PHONE</span>
+                            <span class="contact-value">+91-9650696711</span>
+                        </a>
+                        <a href="https://linkedin.com/in/sourav-singh" target="_blank" class="contact-item">
+                            <span class="contact-icon">💼</span>
+                            <span class="contact-label">LINKEDIN</span>
+                            <span class="contact-value">Sourav Singh</span>
+                        </a>
+                        <a href="https://github.com/Sourav0505" target="_blank" class="contact-item">
+                            <span class="contact-icon">🐙</span>
+                            <span class="contact-label">GITHUB</span>
+                            <span class="contact-value">Sourav0505</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Dock -->
+    <div class="dock">
+        <div class="dock-item" data-window="about" data-tooltip="About">
+            <span>👤</span>
+        </div>
+        <div class="dock-item" data-window="projects" data-tooltip="Projects">
+            <span>📁</span>
+        </div>
+        <div class="dock-item" data-window="skills" data-tooltip="Skills">
+            <span>⚡</span>
+        </div>
+        <div class="dock-item" data-window="education" data-tooltip="Education">
+            <span>🎓</span>
+        </div>
+        <div class="dock-item" data-window="terminal" data-tooltip="Terminal">
+            <span>▶</span>
+        </div>
+        <div class="dock-item" data-window="contact" data-tooltip="Contact">
+            <span>📡</span>
+        </div>
+    </div>
+
+    <!-- Taskbar -->
+    <div class="taskbar">
+        <div class="taskbar-left">
+            <div class="start-button">
+                <span class="start-icon">🚀</span>
+                <span>START</span>
+            </div>
+        </div>
+        <div class="taskbar-center">
+            <span class="taskbar-title">SouravOS v2026</span>
+        </div>
+        <div class="taskbar-right">
+            <span class="taskbar-time" id="clock">00:00</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
